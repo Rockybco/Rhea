@@ -200,7 +200,7 @@
       </ul>
       ${SITE.sections.map(([key, label]) =>
         `<section><h3>${label}</h3><p>${p.sections[key]}</p></section>`).join('')}
-      <p class="case-note">Before and after figures are taken from the supplied profile screenshots. The screenshots do not state a reporting period, and profile-level metrics are not a substitute for per-post analytics.</p>`;
+    `;
     dlg.showModal();
   });
 
