@@ -7,7 +7,7 @@ Four pages: index.html (Home), about.html, work.html, contact.html.
     css/style.css     design tokens (CSS variables), typography, components
     js/main.js        shared header/footer, all editable content (SITE), project dialog, form
     assets/images     portrait and before/after project screenshots
-    assets/documents  CV PDF (placeholder path, not yet supplied)
+    assets/documents  CV PDF (Sulaiman-Mariam-CV.pdf)
     assets/icons      reserved for icons
 
 ## Running it
@@ -19,9 +19,9 @@ Tailwind is loaded from the CDN with the brand colours registered in each page's
 Most styling lives in css/style.css for this prototype. To migrate to a build, install Tailwind, point its content config at the HTML and JS files, and move the tokens into tailwind.config.
 
 ## Content notes
-- Portrait: assets/images/portrait.png (index.html, about.html)
+- Portrait: assets/images/portrait.jpg (index.html, about.html)
 - Project case studies and before/after screenshots: SITE.projects in js/main.js and assets/images
-- CV: rename the path `assets/documents/CV-PLACEHOLDER.pdf` in index.html and drop the real PDF there
+- CV: assets/documents/Sulaiman-Mariam-CV.pdf (linked from index.html)
 - Testimonials: SITE.testimonials in js/main.js (keep the "Placeholder" tag until replaced with genuine feedback)
 - Contact details: contact.html (contact list) and the footer in js/main.js
 
