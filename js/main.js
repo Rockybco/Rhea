@@ -166,7 +166,7 @@ Maryam is creative, intentional, receptive to feedback and genuinely invested in
   render('testimonials', SITE.testimonials.map(t => `
     <figure class="quote">
       <span class="tag">${t.tag || 'Placeholder'}</span>
-      <blockquote>${t.text}</blockquote>
+      <h3>${t.text}</h3>
       <figcaption><strong>${t.name}</strong>${t.role}</figcaption>
     </figure>`).join(''));
 
