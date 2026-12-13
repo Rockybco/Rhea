@@ -26,5 +26,7 @@ Most styling lives in css/style.css for this prototype. To migrate to a build, i
 - Contact details: contact.html (contact list) and the footer in js/main.js
 
 ## Contact form
-The form validates input but does not send anything until an endpoint is set.
+The form validates input, then posts to the configured endpoint.
 Set `data-endpoint` on `#contact-form` in contact.html to a form-handling URL, for example a Formspree or similar endpoint that accepts POST and returns a 2xx status. Until then, visitors see a "not connected yet" message instead of a fake success.
+
+`data-endpoint` on `#contact-form` in contact.html is set to the Formspree endpoint `https://formspree.io/f/mnpvdqjr`. The endpoint accepts POST and returns a 2xx status.
