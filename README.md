@@ -22,7 +22,7 @@ Most styling lives in css/style.css for this prototype. To migrate to a build, i
 - Portrait: assets/images/portrait.jpg (index.html, about.html)
 - Project case studies and before/after screenshots: SITE.projects in js/main.js and assets/images
 - CV: assets/documents/Sulaiman-Mariam-CV.pdf (linked from index.html)
-- Testimonials: SITE.testimonials in js/main.js (keep the "Placeholder" tag until replaced with genuine feedback)
+- Testimonials: SITE.testimonials in js/main.js (first entry is the Maple Muse feedback; remaining are placeholders)
 - Contact details: contact.html (contact list) and the footer in js/main.js
 
 ## Contact form
