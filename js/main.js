@@ -86,9 +86,13 @@
     ],
     // PLACEHOLDER testimonials: replace with genuine client feedback only.
     testimonials: [
-      { name: 'Client name placeholder', role: 'Client role, business name', text: 'Placeholder testimonial. Replace with genuine client feedback.' },
-      { name: 'Client name placeholder', role: 'Client role, business name', text: 'Placeholder testimonial. Replace with genuine client feedback.' },
-      { name: 'Client name placeholder', role: 'Client role, business name', text: 'Placeholder testimonial. Replace with genuine client feedback.' }
+      { name: 'Maple Muse', role: 'Client', tag: 'Maple Muse', text: `Working with Maryam has honestly been such a great experience. She’s been one of the best people I’ve had the opportunity to work with. Beyond managing Maple Muse’s social media account, she brings fresh ideas, takes initiative and genuinely pays attention to the growth of the brand.
+
+Her social media audit was insightful, and I’ve seen her suggestions translate into meaningful improvements in how my brand is presented online. I particularly appreciate how she doesn’t just wait for instructions but actively contributes ideas and looks for ways to make things better for Maple muse.
+
+Maryam is creative, intentional, receptive to feedback and genuinely invested in delivering good results. Having someone who understands your brand vision and is willing to grow with your brand makes all the difference. I’m genuinely glad we got to work together.` },
+      { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' },
+      { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' }
     ],
     sections: [['overview', 'Project overview'], ['brand', 'The brand or business'], ['challenge', 'The challenge'], ['strategy', 'The strategy'], ['execution', 'Creative execution'], ['outcome', 'Outcome or results']]
   };
@@ -161,7 +165,7 @@
   render('gallery', SITE.projects.map(card).join(''));
   render('testimonials', SITE.testimonials.map(t => `
     <figure class="quote">
-      <span class="tag">Placeholder</span>
+      <span class="tag">${t.tag || 'Placeholder'}</span>
       <blockquote>${t.text}</blockquote>
       <figcaption><strong>${t.name}</strong>${t.role}</figcaption>
     </figure>`).join(''));
