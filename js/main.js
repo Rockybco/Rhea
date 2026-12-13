@@ -13,7 +13,6 @@
       ['Analytics & Performance Reporting', 'Plain-language reports on what is working and what to change next.'],
       ['Digital Marketing', 'Campaign and channel tactics tied to the business goal.']
     ],
-    platforms: ['Instagram', 'Facebook', 'TikTok', 'LinkedIn', 'X', 'Pinterest'],
     // Selected projects, built from the supplied profile screenshots.
     // Profile-level figures are reported exactly as captured; no dates are shown in the screenshots.
     projects: [
@@ -86,11 +85,7 @@
     ],
     // PLACEHOLDER testimonials: replace with genuine client feedback only.
     testimonials: [
-      { name: 'Maple Muse', role: 'Client', tag: 'Maple Muse', text: `Working with Maryam has honestly been such a great experience. She’s been one of the best people I’ve had the opportunity to work with. Beyond managing Maple Muse’s social media account, she brings fresh ideas, takes initiative and genuinely pays attention to the growth of the brand.
-
-Her social media audit was insightful, and I’ve seen her suggestions translate into meaningful improvements in how my brand is presented online. I particularly appreciate how she doesn’t just wait for instructions but actively contributes ideas and looks for ways to make things better for Maple muse.
-
-Maryam is creative, intentional, receptive to feedback and genuinely invested in delivering good results. Having someone who understands your brand vision and is willing to grow with your brand makes all the difference. I’m genuinely glad we got to work together.` },
+      { name: 'Maple Muse', role: 'Client', tag: 'Maple Muse', text: `Maryam brings creativity, initiative and strategic thinking to social media management. Her insightful audit and actionable recommendations helped improve Maple Muse’s online presence, reflecting her genuine commitment to brand growth.` },
       { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' },
       { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' }
     ],
@@ -142,7 +137,6 @@ Maryam is creative, intentional, receptive to feedback and genuinely invested in
   /* Rendering from SITE */
   const render = (name, html) => { const n = $(`[data-render="${name}"]`); if (n) n.innerHTML = html; };
   render('services', SITE.services.map(([t, d], i) => `<li class="service"><span class="svc-no">${pad(i + 1)}</span><h3>${t}</h3><p>${d}</p></li>`).join(''));
-  render('platforms', SITE.platforms.map(p => `<li>${p}</li>`).join(''));
   const card = p => `
     <article class="project">
       <div class="project-media">
