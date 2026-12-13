@@ -83,11 +83,8 @@
         }
       }
     ],
-    // PLACEHOLDER testimonials: replace with genuine client feedback only.
     testimonials: [
       { name: 'Maple Muse', role: 'Client', tag: 'Maple Muse', text: `Maryam brings creativity, initiative and strategic thinking to social media management. Her insightful audit and actionable recommendations helped improve Maple Muse’s online presence, reflecting her genuine commitment to brand growth.` },
-      { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' },
-      { name: 'Client name placeholder', role: 'Client role, business name', tag: 'Placeholder', text: 'Placeholder testimonial. Replace with genuine client feedback.' }
     ],
     sections: [['overview', 'Project overview'], ['brand', 'The brand or business'], ['challenge', 'The challenge'], ['strategy', 'The strategy'], ['execution', 'Creative execution'], ['outcome', 'Outcome or results']]
   };
