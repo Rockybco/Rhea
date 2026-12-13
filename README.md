@@ -7,7 +7,7 @@ Four pages: index.html (Home), about.html, work.html, contact.html.
     css/style.css     design tokens (CSS variables), typography, components
     js/main.js        shared header/footer, all editable content (SITE), project dialog, form
     assets/images     portrait and before/after project screenshots
-    assets/documents  CV PDF (Sulaiman-Mariam-CV.pdf)
+    assets/documents  CV PDF (Sulaimon-Mariam-CV.pdf)
     assets/icons      reserved for icons
 
 ## Running it
@@ -21,7 +21,7 @@ Most styling lives in css/style.css for this prototype. To migrate to a build, i
 ## Content notes
 - Portrait: assets/images/portrait.jpg (index.html, about.html)
 - Project case studies and before/after screenshots: SITE.projects in js/main.js and assets/images
-- CV: assets/documents/Sulaiman-Mariam-CV.pdf (linked from index.html)
+- CV: assets/documents/Sulaimon-Mariam-CV.pdf (linked from index.html)
 - Testimonials: SITE.testimonials in js/main.js (all genuine feedback; no placeholders remain)
 - Contact details: contact.html (contact list) and the footer in js/main.js
 
